@@ -1,0 +1,14 @@
+node_modules/
+dist/
+reports/
+coverage/
+playwright-report/
+test-results/
+.husky/_/
+.env
+.env.*
+!.env.example
+*.log
+src/shared/icons/generated/
+.nuxt/
+.output/

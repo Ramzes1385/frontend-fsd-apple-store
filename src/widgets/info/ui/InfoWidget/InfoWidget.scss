@@ -1,0 +1,35 @@
+.info {
+  gap: 32px;
+  padding-bottom: 56px;
+
+  article {
+    padding: 24px;
+    border-radius: 16px;
+    background: var(--soft);
+    max-width: 820px;
+  }
+
+  p {
+    line-height: 1.55;
+  }
+
+  svg {
+    color: #ffad31;
+  }
+
+  .row {
+    flex-wrap: wrap;
+  }
+}
+
+.info__body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+
+  img {
+    margin: auto;
+  }
+}

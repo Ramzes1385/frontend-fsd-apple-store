@@ -1,0 +1,8 @@
+@layer tokens {
+  :root {
+    color-scheme: light;
+
+    --color-background: #fff;
+    --color-contrast: var(--color-on-accent);
+  }
+}

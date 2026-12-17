@@ -1,0 +1,28 @@
+@use 'sass:meta';
+@layer normalize, reset, tokens, base, vendor, layouts, motion;
+@include meta.load-css('../vendor/styles');
+
+@layer reset {
+  @include meta.load-css('./reset');
+}
+
+@layer tokens {
+  @include meta.load-css('./tokens/colors');
+  @include meta.load-css('./tokens/sizes');
+  @include meta.load-css('./tokens/typography');
+}
+
+@layer base {
+  @include meta.load-css('./fonts');
+  @include meta.load-css('./base');
+}
+
+@layer layouts {
+  @include meta.load-css('./layouts');
+}
+
+@layer motion {
+  @include meta.load-css('./motion');
+}
+
+@include meta.load-css('./store');

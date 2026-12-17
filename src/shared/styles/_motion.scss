@@ -1,0 +1,51 @@
+:root {
+  --motion-duration: 260ms;
+  --motion-distance: 14px;
+  --motion-easing: cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+@keyframes content-arrive {
+  from {
+    opacity: 0.72;
+    transform: translateY(var(--motion-distance));
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-leave-active {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-enter-active,
+  .motion-reveal {
+    animation: content-arrive var(--motion-duration) var(--motion-easing);
+  }
+
+  .motion-action {
+    transition: scale 160ms var(--motion-easing);
+
+    &:not(:disabled, [aria-disabled='true']):active {
+      scale: 0.97;
+    }
+  }
+
+  @media (hover: hover) {
+    .motion-action:hover:not(:disabled, [aria-disabled='true'], :active) {
+      scale: 1.03;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-enter-active,
+  .motion-reveal,
+  .motion-action {
+    animation: none;
+    transition: none;
+  }
+}

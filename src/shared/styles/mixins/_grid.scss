@@ -1,0 +1,5 @@
+@mixin grid($min: var(--grid-column-min), $gap: var(--space-4)) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, $min), auto));
+  gap: $gap;
+}

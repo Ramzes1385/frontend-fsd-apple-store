@@ -1,0 +1,50 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding-block: 36px;
+  border-top: 1px solid var(--color-divider);
+
+  .stack {
+    justify-items: start;
+    gap: 12px;
+  }
+
+  .muted {
+    max-width: 260px;
+    line-height: 1.5;
+  }
+
+  svg {
+    width: 46px;
+    height: 46px;
+  }
+
+  a[href^='tel'] {
+    font-size: 36px;
+    font-weight: 500;
+    letter-spacing: -1px;
+  }
+}
+
+@media (width<=1080px) {
+  .footer {
+    flex-wrap: wrap;
+    padding-bottom: 100px;
+  }
+}
+
+@media (width<=600px) {
+  .footer {
+    gap: 24px 12px;
+    font-size: 14px;
+
+    a[href^='tel'] {
+      font-size: 26px;
+    }
+
+    .muted {
+      order: 1;
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "initialJsGzipKiB": 200,
+  "initialCssGzipKiB": 50,
+  "growthGzipKiB": 10,
+  "lazyJsGzipKiB": 150,
+  "lazyCssGzipKiB": 40,
+  "fontKiB": 120,
+  "imageKiB": 500,
+  "spriteGzipKiB": 30
+}

@@ -1,0 +1,38 @@
+.catalog {
+  gap: 28px;
+  padding-bottom: 48px;
+}
+
+.catalog__filter {
+  flex-wrap: wrap;
+
+  .row {
+    flex-wrap: wrap;
+  }
+}
+
+.catalog__empty {
+  justify-items: center;
+  text-align: center;
+  padding: 56px 16px;
+  background: var(--soft);
+  border-radius: 16px;
+}
+
+.catalog__comparison {
+  max-width: 100%;
+  overflow: auto;
+
+  table {
+    min-width: 660px;
+  }
+
+  caption {
+    text-align: left;
+    font-size: 22px;
+  }
+
+  th {
+    font-weight: 500;
+  }
+}

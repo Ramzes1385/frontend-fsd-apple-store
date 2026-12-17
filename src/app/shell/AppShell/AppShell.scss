@@ -1,0 +1,39 @@
+.app-shell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-block-size: 100dvh;
+  background: var(--color-background);
+}
+
+.app-shell__body {
+  display: grid;
+  grid-template-columns: 100%;
+  flex: 1;
+}
+
+.app-shell__body_sidebar {
+  grid-template-columns: max(192px, 20%) minmax(0, auto);
+  gap: var(--space-4);
+}
+
+.app-shell__content {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.app-shell__body_sidebar > .app-shell__content {
+  --container-gutter: 0px;
+}
+
+.app-shell:focus-visible,
+.app-shell__content:focus-visible {
+  outline-offset: -2px;
+}
+
+@media (width < 768px) {
+  .app-shell__body_sidebar {
+    grid-template-columns: 100%;
+    grid-template-rows: max-content auto;
+  }
+}

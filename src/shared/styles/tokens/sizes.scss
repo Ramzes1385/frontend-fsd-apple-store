@@ -1,0 +1,17 @@
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --font-size-body: 16px;
+  --font-size-display: clamp(40px, 8vw, 80px);
+  --font-size-heading: 24px;
+  --font-size-title: clamp(24px, 3vw, 40px);
+  --radius-control: 8px;
+  --control-min-size: 44px;
+  --container-width: 1200px;
+  --container-gutter: var(--space-4);
+  --grid-column-min: 256px;
+}

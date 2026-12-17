@@ -1,0 +1,25 @@
+@use './mixins' as layout;
+
+.layout-container {
+  width: min(100% - 2 * var(--container-gutter), var(--container-width));
+  margin-inline: auto;
+}
+
+.layout-grid {
+  --layout-grid-min: var(--grid-column-min);
+  --layout-grid-gap: var(--space-4);
+
+  @include layout.grid($min: var(--layout-grid-min), $gap: var(--layout-grid-gap));
+}
+
+.layout-row {
+  --layout-row-gap: var(--space-2);
+
+  @include layout.row($gap: var(--layout-row-gap));
+}
+
+.layout-stack {
+  --layout-stack-gap: var(--space-4);
+
+  @include layout.stack($gap: var(--layout-stack-gap));
+}

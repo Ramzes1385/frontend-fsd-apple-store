@@ -1,0 +1,190 @@
+.promo {
+  background: var(--sky);
+  color: var(--hero);
+  overflow: hidden;
+}
+
+.promo__inner,
+.promo__stage {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 480px;
+}
+
+.promo__inner svg {
+  width: 40px;
+  height: 40px;
+}
+
+.promo__stage {
+  gap: 48px;
+  justify-content: center;
+  flex: 1;
+}
+
+.promo__image {
+  width: 398px;
+  height: auto;
+  align-self: start;
+  margin-top: 90px;
+  clip-path: inset(8px 0 0);
+}
+
+.promo__copy {
+  width: 458px;
+  margin-top: 16px;
+}
+
+.promo__name {
+  display: flex;
+  align-items: center;
+  font-size: 88px;
+  font-weight: 700;
+  letter-spacing: -2.6px;
+  line-height: 106px;
+  white-space: pre;
+}
+
+.promo__name i {
+  width: 101px;
+  height: 45px;
+  border: 11px solid;
+  border-radius: 50px;
+  margin: 17px 7px 0;
+}
+
+.promo__second {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.promo__price {
+  font-size: 32px;
+  margin: 18px 0 20px;
+  letter-spacing: -1px;
+
+  span {
+    font-size: 48px;
+    margin-left: 6px;
+    letter-spacing: -2px;
+  }
+}
+
+.action {
+  width: 160px;
+}
+
+.promo_dark {
+  background: black;
+  color: white;
+
+  .promo__image {
+    width: 244px;
+    margin-inline: 77px;
+    margin-top: 0;
+  }
+
+  .promo__copy {
+    width: 460px;
+  }
+}
+
+@media (width <=1080px) {
+  .promo__stage {
+    position: relative;
+    display: block;
+    text-align: center;
+    padding-top: 40px;
+  }
+
+  .promo__image,
+  .promo_dark .promo__image {
+    position: absolute;
+    top: 272px;
+    width: 269px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+  }
+
+  .promo__copy,
+  .promo_dark .promo__copy {
+    width: auto;
+    margin: 0;
+  }
+
+  .promo__name {
+    font-size: 59px;
+    line-height: 72px;
+    justify-content: center;
+    letter-spacing: -3px;
+  }
+
+  .promo__name i {
+    width: 68px;
+    height: 30px;
+    border-width: 7px;
+    margin: 11px 5px 0;
+  }
+
+  .promo__price {
+    margin: 6px 0 16px;
+  }
+}
+
+@media (width <=600px) {
+  .promo__inner,
+  .promo__stage {
+    height: 320px;
+  }
+
+  .promo__stage {
+    padding-top: 16px;
+    min-width: 0;
+  }
+
+  .promo__name {
+    font-size: 37px;
+    letter-spacing: -1.8px;
+    line-height: 45px;
+  }
+
+  .promo__name i {
+    width: 43px;
+    height: 19px;
+    border-width: 5px;
+    margin: 7px 3px 0;
+  }
+
+  .promo__price {
+    font-size: 20px;
+    margin: 8px 0;
+
+    span {
+      font-size: 32px;
+      margin: 0;
+      letter-spacing: -1px;
+    }
+  }
+
+  .promo__image,
+  .promo_dark .promo__image {
+    top: 168px;
+    width: 173px;
+  }
+
+  .promo__inner svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .square {
+    min-width: 24px;
+    margin-top: -36px;
+  }
+
+  .promo__second {
+    font-size: 24px;
+  }
+}

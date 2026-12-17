@@ -1,0 +1,79 @@
+{
+  "name": "frontend-fsd-apple-store",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": "^24.15.0 || >=26.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "icons": "portfolio icons",
+    "typecheck": "portfolio icons && vue-tsc --noEmit",
+    "lint:code": "eslint --config build/eslint.config.js --max-warnings 0 src build test vite.config.ts",
+    "lint:styles": "stylelint --config build/stylelint.config.js \"src/**/*.scss\" --max-warnings 0",
+    "lint": "npm run lint:code && npm run lint:styles",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:e2e": "playwright test --config build/build.playwright.ts",
+    "readme:images": "playwright test --config build/build.readme.ts",
+    "build": "npm run typecheck && vite build",
+    "check": "npm run format:check && npm run lint:styles && npm test && npm run build",
+    "verify": "npm run check && npm run test:e2e",
+    "preview": "vite preview",
+    "prepare": "husky",
+    "component": "portfolio component",
+    "page": "portfolio page",
+    "api:init": "portfolio api:init",
+    "check:architecture": "portfolio check",
+    "check:bundle": "portfolio bundle --stats reports/portfolio-stats.json",
+    "snapshot:bundle": "portfolio snapshot --stats reports/portfolio-stats.json",
+    "prebuild": "portfolio check && npm run lint:code",
+    "postbuild": "npm run check:bundle"
+  },
+  "prettier": "./build/prettier.config.js",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "normalize.css": "8.0.1",
+    "pinia": "^4.1.1",
+    "vue": "^3.5.47",
+    "vue-router": "^5.7.1",
+    "yup": "^1.7.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^24.0.0",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/devtools-api": "^8.2.1",
+    "@vue/eslint-config-typescript": "^14.9.0",
+    "@vue/test-utils": "^2.6.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-perfectionist": "^5.0.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "husky": "^9.1.7",
+    "jsdom": "^28.0.0",
+    "portfolio-vue-tools": "file:tools/portfolio-vue-tools-2.3.0.tgz",
+    "postcss-scss": "^4.0.9",
+    "prettier": "^3.7.0",
+    "sass": "^1.109.0",
+    "stylelint": "^18.2.0",
+    "stylelint-config-standard-scss": "^18.0.0",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.4",
+    "vite-plugin-checker": "^1.1.0",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.2"
+  },
+  "overrides": {
+    "js-beautify": {
+      "glob": "^15.0.5",
+      "editorconfig": "^4.0.3"
+    }
+  },
+  "allowScripts": {
+    "@parcel/watcher": false,
+    "fsevents": false
+  }
+}

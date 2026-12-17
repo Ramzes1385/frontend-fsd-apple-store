@@ -1,0 +1,6 @@
+interface:
+  display_name: 'README сайта Vue и Nuxt'
+  short_description: 'Скриншоты, технологии, запуск и развёртывание сайта'
+  default_prompt: 'Примени $vue-site-readme и подготовь краткий README сайта с актуальными снимками и проверенными командами запуска.'
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,26 @@
+.ui-field {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  width: 100%;
+  text-align: left;
+  color: var(--color-text);
+
+  input {
+    min-height: 56px;
+    font-size: 17px;
+  }
+}
+
+.ui-field__error {
+  padding: 4px;
+  background: white;
+  color: var(--color-danger);
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.ui-field input.ui-field__search {
+  padding-left: 56px;
+  font-size: 20px;
+}

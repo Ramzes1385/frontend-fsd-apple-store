@@ -1,0 +1,5 @@
+.centered-layout {
+  display: grid;
+  place-items: center;
+  padding: var(--space-6) var(--container-gutter);
+}

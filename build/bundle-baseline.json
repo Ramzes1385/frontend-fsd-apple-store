@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "assets/api-DDFoc5AY.js",
+      "kind": "js",
+      "initial": false,
+      "bytes": 59186,
+      "gzip": 21789,
+      "packages": {
+        "axios": 123163
+      }
+    },
+    {
+      "path": "assets/catalog-D6r6Lomy.js",
+      "kind": "js",
+      "initial": false,
+      "bytes": 4565,
+      "gzip": 2097,
+      "packages": {}
+    },
+    {
+      "path": "assets/catalog-DzrgEjas.css",
+      "kind": "css",
+      "initial": false,
+      "bytes": 620,
+      "gzip": 308,
+      "packages": {}
+    },
+    {
+      "path": "assets/cyrillic-2agz58b6.woff2",
+      "kind": "font",
+      "initial": false,
+      "bytes": 18780,
+      "gzip": 18808,
+      "packages": {}
+    },
+    {
+      "path": "assets/dialog-BIIFCmRa.js",
+      "kind": "js",
+      "initial": false,
+      "bytes": 9976,
+      "gzip": 3964,
+      "packages": {}
+    },
+    {
+      "path": "assets/dialog-Ccwxmgcd.css",
+      "kind": "css",
+      "initial": false,
+      "bytes": 1297,
+      "gzip": 514,
+      "packages": {}
+    },
+    {
+      "path": "assets/favicon-CT8hO-A6.svg",
+      "kind": "image",
+      "initial": false,
+      "bytes": 1405,
+      "gzip": 733,
+      "packages": {}
+    },
+    {
+      "path": "assets/home-A-zYIq2G.css",
+      "kind": "css",
+      "initial": false,
+      "bytes": 7628,
+      "gzip": 1727,
+      "packages": {}
+    },
+    {
+      "path": "assets/home-CdA4GR_N.js",
+      "kind": "js",
+      "initial": false,
+      "bytes": 8121,
+      "gzip": 3433,
+      "packages": {}
+    },
+    {
+      "path": "assets/index-5PmUo_2z.css",
+      "kind": "css",
+      "initial": true,
+      "bytes": 18350,
+      "gzip": 4940,
+      "packages": {}
+    },
+    {
+      "path": "assets/index-ClaoGrvm.js",
+      "kind": "js",
+      "initial": true,
+      "bytes": 27037,
+      "gzip": 9546,
+      "packages": {}
+    },
+    {
+      "path": "assets/index.esm-0R3zzJLM.js",
+      "kind": "js",
+      "initial": false,
+      "bytes": 41118,
+      "gzip": 12861,
+      "packages": {
+        "property-expr": 3093,
+        "tiny-case": 2852,
+        "toposort": 2241,
+        "yup": 62249
+      }
+    },
+    {
+      "path": "assets/info-Cen_ny9J.css",
+      "kind": "css",
+      "initial": false,
+      "bytes": 521,
+      "gzip": 297,
+      "packages": {}
+    },
+    {
+      "path": "assets/info-DTZtKJoZ.js",
+      "kind": "js",
+      "initial": false,
+      "bytes": 4270,
+      "gzip": 2032,
+      "packages": {}
+    },
+    {
+      "path": "assets/latin-B-_oQOMI.woff2",
+      "kind": "font",
+      "initial": false,
+      "bytes": 48368,
+      "gzip": 48371,
+      "packages": {}
+    },
+    {
+      "path": "assets/missing-Bnmb3WoM.js",
+      "kind": "js",
+      "initial": false,
+      "bytes": 929,
+      "gzip": 620,
+      "packages": {}
+    },
+    {
+      "path": "assets/missing-cN150zPY.css",
+      "kind": "css",
+      "initial": false,
+      "bytes": 474,
+      "gzip": 285,
+      "packages": {}
+    },
+    {
+      "path": "assets/product-BcRpN3qb.css",
+      "kind": "css",
+      "initial": false,
+      "bytes": 632,
+      "gzip": 320,
+      "packages": {}
+    },
+    {
+      "path": "assets/product-C050BMCh.js",
+      "kind": "js",
+      "initial": false,
+      "bytes": 3971,
+      "gzip": 1731,
+      "packages": {}
+    },
+    {
+      "path": "assets/shop-BETh6RYv.js",
+      "kind": "js",
+      "initial": true,
+      "bytes": 5655,
+      "gzip": 1541,
+      "packages": {}
+    },
+    {
+      "path": "assets/shopping-CfMZXKs7.js",
+      "kind": "js",
+      "initial": false,
+      "bytes": 3451,
+      "gzip": 1512,
+      "packages": {}
+    },
+    {
+      "path": "assets/shopping-Vk50ceXY.css",
+      "kind": "css",
+      "initial": false,
+      "bytes": 2618,
+      "gzip": 765,
+      "packages": {}
+    },
+    {
+      "path": "assets/sprite-CKfPQPjE.svg",
+      "kind": "sprite",
+      "initial": false,
+      "bytes": 18798,
+      "gzip": 5698,
+      "packages": {}
+    },
+    {
+      "path": "assets/ui-4gQf_Z88.js",
+      "kind": "js",
+      "initial": true,
+      "bytes": 3835,
+      "gzip": 1638,
+      "packages": {}
+    },
+    {
+      "path": "assets/ui-DLDxYQlu.css",
+      "kind": "css",
+      "initial": true,
+      "bytes": 3569,
+      "gzip": 1065,
+      "packages": {}
+    },
+    {
+      "path": "assets/validation-BuoOXnjH.js",
+      "kind": "js",
+      "initial": false,
+      "bytes": 120,
+      "gzip": 128,
+      "packages": {}
+    },
+    {
+      "path": "assets/vue-vendor-DORLdrEV.js",
+      "kind": "js",
+      "initial": true,
+      "bytes": 119466,
+      "gzip": 45133,
+      "packages": {
+        "@vue/shared": 9268,
+        "@vue/reactivity": 40650,
+        "@vue/runtime-core": 141939,
+        "@vue/runtime-dom": 30113,
+        "pinia": 12828,
+        "vue-router": 55121
+      }
+    },
+    {
+      "path": "images/bank.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 186297,
+      "gzip": 185075,
+      "packages": {}
+    },
+    {
+      "path": "images/credit.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 186297,
+      "gzip": 185075,
+      "packages": {}
+    },
+    {
+      "path": "images/delivery.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 162845,
+      "gzip": 162259,
+      "packages": {}
+    },
+    {
+      "path": "images/discount.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 184312,
+      "gzip": 183896,
+      "packages": {}
+    },
+    {
+      "path": "images/empty.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 252799,
+      "gzip": 252784,
+      "packages": {}
+    },
+    {
+      "path": "images/hero.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 265703,
+      "gzip": 265208,
+      "packages": {}
+    },
+    {
+      "path": "images/letter-phone.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 98103,
+      "gzip": 97770,
+      "packages": {}
+    },
+    {
+      "path": "images/letter.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 142912,
+      "gzip": 142776,
+      "packages": {}
+    },
+    {
+      "path": "images/letters.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 16063,
+      "gzip": 15264,
+      "packages": {}
+    },
+    {
+      "path": "images/missing.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 79410,
+      "gzip": 78388,
+      "packages": {}
+    },
+    {
+      "path": "images/phone.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 284008,
+      "gzip": 283726,
+      "packages": {}
+    },
+    {
+      "path": "images/pro.jpg",
+      "kind": "image",
+      "initial": false,
+      "bytes": 64572,
+      "gzip": 61597,
+      "packages": {}
+    },
+    {
+      "path": "images/refund.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 252799,
+      "gzip": 252784,
+      "packages": {}
+    },
+    {
+      "path": "images/silver.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 45756,
+      "gzip": 45789,
+      "packages": {}
+    },
+    {
+      "path": "images/vk.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 139672,
+      "gzip": 136700,
+      "packages": {}
+    },
+    {
+      "path": "images/wallet.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 123826,
+      "gzip": 122517,
+      "packages": {}
+    },
+    {
+      "path": "images/warranty.png",
+      "kind": "image",
+      "initial": false,
+      "bytes": 179506,
+      "gzip": 178847,
+      "packages": {}
+    }
+  ]
+}

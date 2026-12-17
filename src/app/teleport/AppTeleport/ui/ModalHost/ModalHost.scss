@@ -1,0 +1,13 @@
+.modal-host {
+  width: min(448px, calc(100% - var(--space-8)));
+  max-height: calc(100dvh - var(--space-8));
+  margin: auto;
+}
+
+.modal-host__title {
+  margin-bottom: var(--space-3);
+}
+
+.modal-host__close {
+  margin-top: var(--space-6);
+}

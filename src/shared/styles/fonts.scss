@@ -1,0 +1,18 @@
+@font-face {
+  font-family: Inter;
+  src: url('../fonts/latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter;
+  src: url('../fonts/cyrillic.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0400-052F, U+2116, U+20BD;
+}
+
+:root {
+  --font-family-system: 'SF Pro Display', inter, arial, sans-serif;
+}

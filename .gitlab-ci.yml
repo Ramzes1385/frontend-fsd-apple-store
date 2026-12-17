@@ -1,0 +1,25 @@
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS
+      when: never
+    - if: $CI_COMMIT_BRANCH || $CI_COMMIT_TAG
+
+site-verify:
+  image: node:24-bookworm
+  interruptible: true
+  variables:
+    HUSKY: '0'
+    PLAYWRIGHT_CHANNEL: chromium
+    NUXT_TELEMETRY_DISABLED: '1'
+  script:
+    - npm ci --include=dev --no-audit --no-fund
+    - npx playwright install --with-deps chromium
+    - npm run verify
+  artifacts:
+    when: on_failure
+    access: developer
+    expire_in: 3 days
+    paths:
+      - reports/portfolio-stats.json
+      - test-results/

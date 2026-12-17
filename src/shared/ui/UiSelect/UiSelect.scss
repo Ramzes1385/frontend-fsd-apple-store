@@ -1,0 +1,9 @@
+.ui-select {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+
+  select {
+    cursor: pointer;
+  }
+}

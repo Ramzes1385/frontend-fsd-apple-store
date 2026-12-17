@@ -1,0 +1,28 @@
+.missing {
+  text-align: center;
+  padding: 40px 16px;
+
+  p {
+    font-size: 20px;
+    margin: 12px 0 28px;
+  }
+
+  div {
+    position: relative;
+    max-width: 456px;
+    margin: auto;
+  }
+
+  img {
+    transform: scaleX(-1);
+  }
+
+  strong {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: min(128px, 25vw);
+    color: #b6f2ff;
+  }
+}

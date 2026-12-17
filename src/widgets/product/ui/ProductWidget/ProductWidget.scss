@@ -1,0 +1,42 @@
+.product {
+  padding-bottom: 48px;
+  gap: 32px;
+
+  .row {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}
+
+.product__main {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 32px;
+
+  img {
+    width: 38%;
+    max-width: 400px;
+    object-fit: contain;
+  }
+}
+
+.product__price {
+  font-size: 32px;
+  font-weight: 600;
+
+  del {
+    font-size: 20px;
+    font-weight: 400;
+  }
+}
+
+@media (width <=720px) {
+  .product__main {
+    flex-direction: column;
+
+    img {
+      width: 60%;
+    }
+  }
+}

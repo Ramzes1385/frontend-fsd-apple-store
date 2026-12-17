@@ -1,0 +1,10 @@
+package-lock.json
+dist/
+reports/
+test-results/
+playwright-report/
+coverage/
+.husky/_/
+src/shared/icons/generated/
+.nuxt/
+.output/
