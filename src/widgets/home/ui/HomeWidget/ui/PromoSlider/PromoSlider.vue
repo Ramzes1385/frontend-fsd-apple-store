@@ -13,7 +13,7 @@
       <div :key="slide.id" class="promo__stage motion-reveal" aria-live="polite">
         <img
           class="promo__image"
-          :src="second ? '/images/pro.jpg' : '/images/hero.png'"
+          :src="second ? imageBase + 'pro.jpg' : imageBase + 'hero.png'"
           :alt="slide.name"
           width="398"
           height="479"
@@ -37,6 +37,7 @@
 
 <script setup lang="ts">
 import { money } from '@/entities/shop'
+import { imageBase } from '@/shared/images'
 import { UiIcon, UiButton, UiLink } from '@/shared/ui'
 import { usePromoSlider } from './PromoSlider.composable'
 import type { PromoSliderProps } from './PromoSlider.types'

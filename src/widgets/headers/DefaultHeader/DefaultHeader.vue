@@ -22,7 +22,7 @@
             href="https://t.me/+78125619662"
             ><UiIcon name="telegram" /></UiLink
           ><UiLink variant="plain" class="social" to="/info/contacts" aria-label="Контакты магазина"
-            ><img :src="'/images/vk.png'" alt=""
+            ><img :src="imageBase + 'vk.png'" alt=""
           /></UiLink>
         </div>
       </div>
@@ -88,7 +88,7 @@
             class="row"
             :to="'/product/' + item.id"
             @click="close"
-            ><img width="58" height="64" :src="item.image" alt="" /><span
+            ><img width="58" height="64" :src="imageBase + item.image" alt="" /><span
               >{{ item.name }}<br /><b>{{ money(item.price) }}</b></span
             ><span class="blue">Подробнее</span></UiLink
           >
@@ -154,7 +154,8 @@
         ><UiIcon :name="cat.icon" />{{ cat.name }}</UiLink
       >
       <UiLink variant="plain" class="header__promo row" to="/product/14-pro-max-128"
-        ><img :src="'/images/pro.jpg'" width="50" alt="" />iPhone 14 Pro Max<UiIcon name="arrow"
+        ><img :src="imageBase + 'pro.jpg'" width="50" alt="" />iPhone 14 Pro Max<UiIcon
+          name="arrow"
       /></UiLink>
     </nav>
     <nav class="header__tabs" aria-label="Покупки">
@@ -171,6 +172,7 @@
 </template>
 
 <script setup lang="ts">
+import { imageBase } from '@/shared/images'
 import { links, categories, money } from '@/entities/shop'
 import { useDefaultHeader } from './DefaultHeader.composable'
 import { UiIcon, UiField, UiButton, UiLink } from '@/shared/ui'

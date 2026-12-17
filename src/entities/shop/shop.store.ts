@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia'
-import { products } from './shop.data'
+import { products } from './shop.data.ts'
 import { computed, ref, watch } from 'vue'
 import type { CartLine, Product, DialogName, Quantities } from './shop.types'
 

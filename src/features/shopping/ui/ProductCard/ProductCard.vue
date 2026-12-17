@@ -27,7 +27,7 @@
       ><h3 itemprop="name">{{ product.name }}</h3>
       <img
         itemprop="image"
-        :src="product.image"
+        :src="imageBase + product.image"
         :alt="product.name"
         loading="lazy"
         width="266"
@@ -85,6 +85,7 @@
 </template>
 
 <script setup lang="ts">
+import { imageBase } from '@/shared/images'
 import { money, useShopStore } from '@/entities/shop'
 import { UiIcon, UiButton, UiLink } from '@/shared/ui'
 import type { ProductCardProps } from './ProductCard.types'

@@ -1,5 +1,7 @@
 # iStoreApple
 
+[Открыть сайт](https://ramzes1385.github.io/frontend-fsd-apple-store/)
+
 Адаптивная витрина iPhone по [макету Figma](https://www.figma.com/design/7Rc94OrT6HyAv5eA4KLwP4/?node-id=1-2). Найдите модель, сравните цены и выберите способ получения.
 
 | На компьютере                                                           | На телефоне                                                      |
@@ -31,6 +33,10 @@ npm run dev
 Откройте [localhost:5173](http://localhost:5173). Адрес API можно оставить пустым.
 
 ## Развёртывание
+
+После обновления `main` GitHub Actions запускает проверки и публикует `dist/` в GitHub Pages. Команда `npm run build:pages` создаёт сборку для подпапки проекта и HTML-файлы для прямого входа по ссылкам.
+
+Для запуска в Docker из корня домена выполните
 
 ```sh
 docker build -t frontend-fsd-apple-store .

@@ -18,7 +18,7 @@
           <section v-if="part === 1" class="home__pro">
             <div class="wrap row">
               <img
-                :src="'/images/pro.jpg'"
+                :src="imageBase + 'pro.jpg'"
                 width="246"
                 height="619"
                 alt="iPhone 14 Pro Max"
@@ -41,7 +41,7 @@
       <div class="home__list">
         <article v-for="benefit in benefits" :key="benefit.image">
           <img
-            :src="'/images/' + benefit.image + '.png'"
+            :src="imageBase + benefit.image + '.png'"
             loading="lazy"
             alt=""
             width="160"
@@ -56,11 +56,11 @@
     <section class="home__mail">
       <div class="wrap row">
         <div class="home__art">
-          <img :src="'/images/letters.png'" loading="lazy" alt="" /><img
-            :src="'/images/letter-phone.png'"
+          <img :src="imageBase + 'letters.png'" loading="lazy" alt="" /><img
+            :src="imageBase + 'letter-phone.png'"
             loading="lazy"
             alt=""
-          /><img :src="'/images/letter.png'" loading="lazy" alt="" />
+          /><img :src="imageBase + 'letter.png'" loading="lazy" alt="" />
         </div>
         <div class="home__subscribe">
           <h2>Подписка на рассылку акций!</h2>
@@ -85,6 +85,7 @@
 
 <script setup lang="ts">
 import { PromoSlider } from './ui'
+import { imageBase } from '@/shared/images'
 import { ProductCard } from '@/features/shopping'
 import { UiField, UiButton, UiLink } from '@/shared/ui'
 import { useHomeWidget } from './HomeWidget.composable'

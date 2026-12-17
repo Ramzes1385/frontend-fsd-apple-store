@@ -22,7 +22,7 @@
           <p>{{ part.text }}</p>
         </article>
       </div>
-      <img v-if="parts.length" :src="'/images/' + slug + '.png'" width="240" alt="" />
+      <img v-if="parts.length" :src="imageBase + slug + '.png'" width="240" alt="" />
     </div>
     <div class="row">
       <UiButton class="action" variant="plain" @click="shop.open('callback')"
@@ -33,6 +33,7 @@
 </template>
 
 <script setup lang="ts">
+import { imageBase } from '@/shared/images'
 import { UiButton, UiLink, UiIcon } from '@/shared/ui'
 import { useInfoWidget } from './InfoWidget.composable'
 import type { InfoWidgetProps } from './InfoWidget.types'

@@ -5,7 +5,7 @@
       <UiLink variant="plain" to="/catalog/iphone">iPhone</UiLink> / {{ item.name }}
     </div>
     <div class="product__main">
-      <img :src="item.image" :alt="item.name" width="400" height="490" />
+      <img :src="imageBase + item.image" :alt="item.name" width="400" height="490" />
       <div class="stack">
         <h1>{{ item.name }}</h1>
         <p class="muted">
@@ -77,6 +77,7 @@
 </template>
 
 <script setup lang="ts">
+import { imageBase } from '@/shared/images'
 import { links, money } from '@/entities/shop'
 import { ProductCard } from '@/features/shopping'
 import { UiButton, UiLink, UiIcon } from '@/shared/ui'

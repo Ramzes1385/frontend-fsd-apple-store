@@ -19,6 +19,7 @@
     "test:e2e": "playwright test --config build/build.playwright.ts",
     "readme:images": "playwright test --config build/build.readme.ts",
     "build": "npm run typecheck && vite build",
+    "build:pages": "npm run build -- --base /frontend-fsd-apple-store/ && node build/build.pages.ts",
     "check": "npm run format:check && npm run lint:styles && npm test && npm run build",
     "verify": "npm run check && npm run test:e2e",
     "preview": "vite preview",

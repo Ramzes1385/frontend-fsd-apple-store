@@ -31,7 +31,7 @@
         <UiButton variant="plain" class="action" @click="close">Продолжить покупки</UiButton>
       </template>
       <template v-else-if="shop.dialog === 'cart' && !shop.count"
-        ><img class="modal__empty" :src="'/images/empty.png'" width="160" alt="" />
+        ><img class="modal__empty" :src="imageBase + 'empty.png'" width="160" alt="" />
         <p>Но вы можете легко это исправить</p>
         <UiLink variant="plain" class="action" to="/catalog/all" @click="close"
           >В каталог</UiLink
@@ -39,7 +39,7 @@
       >
       <template v-else>
         <div v-if="showProduct" class="row modal__product">
-          <img :src="shop.current.image" width="84" alt="" />
+          <img :src="imageBase + shop.current.image" width="84" alt="" />
           <div>
             <h3>{{ shop.current.name }}</h3>
             <p>{{ money(shop.current.price) }}</p>
@@ -55,7 +55,7 @@
         <form v-else class="modal__form" novalidate @submit.prevent="submit">
           <div v-if="shop.dialog === 'cart'" class="stack modal__lines">
             <div v-for="line in shop.lines" :key="line.product.id" class="row modal__line">
-              <img width="58" :src="line.product.image" alt="" />
+              <img width="58" :src="imageBase + line.product.image" alt="" />
               <div class="stack">
                 <span>{{ line.product.name }}</span>
                 <div class="space">
@@ -170,6 +170,7 @@
 
 <script setup lang="ts">
 import { money } from '@/entities/shop'
+import { imageBase } from '@/shared/images'
 import { useShopDialog } from './ShopDialog.composable'
 import type { ShopDialogProps } from './ShopDialog.types'
 import { UiButton, UiLink, UiIcon, UiField, UiSelect } from '@/shared/ui'
